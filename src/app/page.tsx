@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "https://wa.me/96100000000",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-p7ze3nb4.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-p7ze3nb4.jpg?_wi=1"
       imageAlt="Hotel Exterior"
       avatars={[
         {
@@ -176,7 +176,7 @@ export default function LandingPage() {
           title: "Parking",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-bxd7v3h9.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-bxd7v3h9.jpg?_wi=1"
       imageAlt="Modern Room Interior"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -194,21 +194,21 @@ export default function LandingPage() {
           id: "1",
           name: "Hotel Exterior",
           price: "",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-p7ze3nb4.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-p7ze3nb4.jpg?_wi=2",
           imageAlt: "Hotel Exterior",
         },
         {
           id: "2",
           name: "View & Surroundings",
           price: "",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-v72db785.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-v72db785.jpg?_wi=1",
           imageAlt: "Scenic View",
         },
         {
           id: "3",
           name: "Rooms",
           price: "",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-bxd7v3h9.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-bxd7v3h9.jpg?_wi=2",
           imageAlt: "Bedroom",
         },
         {
@@ -283,7 +283,7 @@ export default function LandingPage() {
           content: "We are centrally located in Ghazir, within easy reach of Jounieh and main transport links.",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-v72db785.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWKpwCC5oe3ZUkWcPTAnkk9B9m/uploaded-1776506367061-v72db785.jpg?_wi=2"
       imageAlt="Location View"
       mediaAnimation="slide-up"
       title="Location"
